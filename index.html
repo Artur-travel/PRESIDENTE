@@ -241,6 +241,54 @@ footer.site{--fbg:#1d3a2e;background-color:var(--fbg);background-image:repeating
 .f-rate b{font-family:var(--display);font-size:1.6rem;font-weight:400}
 .f-rate small{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
 .f-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:64px;padding-top:20px;border-top:1px solid var(--line);font-size:.78rem;color:var(--muted)}
+
+/* ===== Club edition: emerald · graphite · muted brass · ivory ===== */
+:root{
+  --ink:#0e1a15;            /* near-black green ground */
+  --wall:#14302a;           /* deep emerald */
+  --felt:#1b3d33;
+  --graphite:#2a2a27;
+  --brass:#bfa16b;          /* muted brass, lines and small accents only */
+  --brass-soft:#bfa16b26;
+  --ivory:#efe8da;
+  --cream:#efe8da;
+  --muted:#a7ab9f;
+  --line:#bfa16b38;
+}
+.btn-gold{background:var(--ivory);color:var(--graphite);border-color:var(--ivory)}
+.btn-gold:hover{background:transparent;color:var(--ivory);border-color:var(--brass)}
+.btn-ghost{border-color:color-mix(in srgb,var(--cream) 40%,transparent)}
+.btn-ghost:hover{background:transparent;border-color:var(--brass)}
+.tier .chip[aria-pressed="true"],.lang button[aria-pressed="true"]{background:var(--cream);color:var(--ink)}
+.lb-btn:hover{background:var(--cream);color:var(--ink)}
+.more-ph{background:var(--ink);color:var(--cream);border:1px solid var(--brass)}
+.branch .ph .tag{background:var(--ink);color:var(--brass);border:1px solid var(--brass)}
+
+/* first screen: original look, brighter gold */
+.hero,header.top{--brass:#cfa955;--line:#cfa95540}
+.hero .btn-gold,header.top .btn-gold{background:var(--brass);color:#0b1712;border-color:var(--brass)}
+.hero .btn-gold:hover,header.top .btn-gold:hover{background:var(--cream);border-color:var(--cream);color:#0b1712}
+.hero .btn-ghost{border-color:var(--brass)}
+.hero .btn-ghost:hover{background:#cfa95533}
+header.top .lang button[aria-pressed="true"]{background:var(--brass);color:#0b1712}
+
+/* light sections: prices, masters, reviews */
+.light{
+  --ink:#efe8da;--cream:#2a2a27;--muted:#6b675d;--line:#2a2a2726;--brass:#8f7444;--brass-soft:#8f744422;--felt:#e7dfcf;--wall:#e7dfcf;
+  background:#efe8da;color:#2a2a27;color-scheme:light}
+.masters.light{background:#e9e1d1}
+.reviews.light{background:#efe8da;background-image:none}
+.light .card{background:#f6f1e7;border-color:#2a2a2718}
+.light .mono{background:#14302a;color:#bfa16b;border-color:#bfa16b}
+.light .eyebrow{color:#8f7444}
+.light .btn-gold{background:#14302a;color:#efe8da;border-color:#14302a}
+.light .btn-gold:hover{background:transparent;color:#14302a}
+.light .lb-btn{background:transparent;color:#2a2a27;border-color:#2a2a2740}
+.light .lb-btn:hover{background:#14302a;color:#efe8da}
+.light .tier .chip[aria-pressed="true"]{background:#14302a;color:#efe8da}
+.light .chip[aria-pressed="true"]{background:#2a2a27;color:#efe8da;border-color:#2a2a27}
+.light .pr b span,.light .stars{color:#8f7444}
+.light .r-dots span.on{background:#8f7444}
 </style>
 </head>
 <body>
@@ -311,7 +359,7 @@ footer.site{--fbg:#1d3a2e;background-color:var(--fbg);background-image:repeating
     </div>
   </section>
 
-  <section id="services">
+  <section id="services" class="light">
     <div class="wrap">
       <div class="sec-head">
         <div>
@@ -329,7 +377,7 @@ footer.site{--fbg:#1d3a2e;background-color:var(--fbg);background-image:repeating
     </div>
   </section>
 
-  <section class="masters" id="masters">
+  <section class="masters light" id="masters">
     <div class="wrap">
       <div class="sec-head">
         <div>
@@ -355,7 +403,7 @@ footer.site{--fbg:#1d3a2e;background-color:var(--fbg);background-image:repeating
     </div>
   </section>
 
-  <section class="reviews" id="reviews">
+  <section class="reviews light" id="reviews">
     <div class="wrap">
       <div class="sec-head">
         <div>
